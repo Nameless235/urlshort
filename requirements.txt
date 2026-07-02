@@ -1,0 +1,6 @@
+flask==3.0.0
+flask-cors==4.0.0
+flask-sqlalchemy==3.1.1
+shortuuid==1.0.11
+qrcode[pil]==7.4.2
+gunicorn==21.2.0
